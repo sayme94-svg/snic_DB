@@ -1,0 +1,39 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f766e"/>
+      <stop offset="0.5" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1170 185) rotate(135) scale(560 360)">
+      <stop stop-color="#7dd3fc" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <rect width="1600" height="900" fill="url(#r)"/>
+  <g opacity="0.19" stroke="#ecfeff" stroke-width="2">
+    <path d="M80 700H1520"/>
+    <path d="M160 760H1460"/>
+    <path d="M220 620H1380"/>
+    <path d="M1080 120v630M1160 90v670M1240 160v560"/>
+    <path d="M1010 250h330M980 330h390M1025 410h310"/>
+  </g>
+  <g opacity="0.62">
+    <path d="M170 685V445l150-70 155 70v240H170Z" fill="#e0f2fe"/>
+    <path d="M210 685V500h55v185h-55Zm95 0V500h55v185h-55Zm95 0V500h55v185h-55Z" fill="#0f172a" opacity="0.55"/>
+    <path d="M520 685V390l120 70 120-70 120 70 120-70v295H520Z" fill="#ccfbf1"/>
+    <path d="M565 520h85v65h-85v-65Zm130 0h85v65h-85v-65Zm130 0h85v65h-85v-65Z" fill="#0f172a" opacity="0.48"/>
+    <path d="M1120 685V300h80v385h-80Zm120 0V230h90v455h-90Zm135 0V360h70v325h-70Z" fill="#dbeafe"/>
+  </g>
+  <g opacity="0.55" fill="#ffffff">
+    <circle cx="310" cy="250" r="55"/>
+    <circle cx="395" cy="250" r="55"/>
+    <circle cx="352" cy="325" r="55"/>
+    <path d="M352 268l19 39 43 6-31 30 7 43-38-20-38 20 7-43-31-30 43-6 19-39Z" fill="#14b8a6"/>
+  </g>
+  <g opacity="0.22" fill="#ffffff">
+    <circle cx="1320" cy="160" r="5"/><circle cx="1375" cy="205" r="4"/><circle cx="1430" cy="145" r="6"/>
+    <circle cx="1020" cy="135" r="4"/><circle cx="930" cy="205" r="5"/><circle cx="830" cy="150" r="3"/>
+  </g>
+</svg>

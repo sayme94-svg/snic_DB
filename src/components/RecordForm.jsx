@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import React, { useMemo, useState } from 'react'
 
 function emptyData(fields) {
   return Object.fromEntries(fields.map((field) => [field.key, '']))

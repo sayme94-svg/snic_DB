@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import RecordForm from '../components/RecordForm.jsx'
 import { useFields } from '../hooks/useFields.js'

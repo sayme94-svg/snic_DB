@@ -1,3 +1,4 @@
+import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import RecordForm from '../components/RecordForm.jsx'
 import { useFields } from '../hooks/useFields.js'

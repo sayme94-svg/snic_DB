@@ -1,3 +1,4 @@
+import React from 'react'
 import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { useAuth } from '../lib/auth.jsx'
 

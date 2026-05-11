@@ -4,7 +4,7 @@
 
 update public.profiles
 set role = 'admin', updated_at = now()
-where email = 'sayme94@gmail.com';
+where email = '관리자이메일@example.com';
 
 -- 확인
 select id, email, full_name, role, created_at
